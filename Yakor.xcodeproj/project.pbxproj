@@ -1,0 +1,438 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA000001 /* YakorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100001; };
+		AA000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100002; };
+		AA000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA100003; };
+		AA000004 /* KeyboardSound.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = AA100004; };
+		AA000010 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100010; };
+		AA000011 /* OnboardingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100011; };
+		AA000012 /* UserProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100012; };
+		AA000013 /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100013; };
+		AA000020 /* LaunchScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100020; };
+		AA000021 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100021; };
+		AA000022 /* OnboardingIntroView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100022; };
+		AA000023 /* OnboardingDistractionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100023; };
+		AA000024 /* OnboardingGoalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100024; };
+		AA000025 /* OnboardingHowItWorksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100025; };
+		AA000026 /* OnboardingNextStepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100026; };
+		AA000027 /* OnboardingWorkRelationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100027; };
+		AA000028 /* OnboardingScheduleSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100028; };
+		AA000030 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100030; };
+		AA000031 /* ForestSceneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100031; };
+		AA000032 /* ForestProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100032; };
+		AA000033 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100033; };
+		AA000034 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100034; };
+		AA000035 /* AnimatedBackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100035; };
+		AA000036 /* SelectableCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100036; };
+		AA000037 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100037; };
+		AA000038 /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100038; };
+		AA000039 /* ForestIntroOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100039; };
+		AA000040 /* OnboardingSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100040; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA200001 /* Yakor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Yakor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA100001 /* YakorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YakorApp.swift; sourceTree = "<group>"; };
+		AA100002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA100003 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA100004 /* KeyboardSound.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = KeyboardSound.mp3; sourceTree = "<group>"; };
+		AA100010 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		AA100011 /* OnboardingState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingState.swift; sourceTree = "<group>"; };
+		AA100012 /* UserProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProgress.swift; sourceTree = "<group>"; };
+		AA100013 /* Achievement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Achievement.swift; sourceTree = "<group>"; };
+		AA100020 /* LaunchScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchScreenView.swift; sourceTree = "<group>"; };
+		AA100021 /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		AA100022 /* OnboardingIntroView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingIntroView.swift; sourceTree = "<group>"; };
+		AA100023 /* OnboardingDistractionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingDistractionsView.swift; sourceTree = "<group>"; };
+		AA100024 /* OnboardingGoalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingGoalView.swift; sourceTree = "<group>"; };
+		AA100025 /* OnboardingHowItWorksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingHowItWorksView.swift; sourceTree = "<group>"; };
+		AA100026 /* OnboardingNextStepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingNextStepView.swift; sourceTree = "<group>"; };
+		AA100027 /* OnboardingWorkRelationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingWorkRelationView.swift; sourceTree = "<group>"; };
+		AA100028 /* OnboardingScheduleSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingScheduleSetupView.swift; sourceTree = "<group>"; };
+		AA100030 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		AA100031 /* ForestSceneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForestSceneView.swift; sourceTree = "<group>"; };
+		AA100032 /* ForestProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForestProgressView.swift; sourceTree = "<group>"; };
+		AA100033 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AA100034 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		AA100035 /* AnimatedBackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimatedBackgroundView.swift; sourceTree = "<group>"; };
+		AA100036 /* SelectableCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectableCard.swift; sourceTree = "<group>"; };
+		AA100037 /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
+		AA100038 /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
+		AA100039 /* ForestIntroOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForestIntroOverlay.swift; sourceTree = "<group>"; };
+		AA100040 /* OnboardingSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingSummaryView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA300001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA400001 = {
+			isa = PBXGroup;
+			children = (
+				AA400002 /* Yakor */,
+				AA400010 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA400002 /* Yakor */ = {
+			isa = PBXGroup;
+			children = (
+				AA100001 /* YakorApp.swift */,
+				AA100002 /* ContentView.swift */,
+				AA400003 /* Models */,
+				AA400004 /* Views */,
+				AA400008 /* Components */,
+				AA400009 /* Resources */,
+				AA100003 /* Assets.xcassets */,
+			);
+			path = Yakor;
+			sourceTree = "<group>";
+		};
+		AA400003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA100010 /* AppState.swift */,
+				AA100011 /* OnboardingState.swift */,
+				AA100012 /* UserProgress.swift */,
+				AA100013 /* Achievement.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA400004 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA400005 /* Onboarding */,
+				AA400006 /* Main */,
+				AA400007 /* Forest */,
+				AA400011 /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA400005 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				AA100020 /* LaunchScreenView.swift */,
+				AA100021 /* WelcomeView.swift */,
+				AA100022 /* OnboardingIntroView.swift */,
+				AA100023 /* OnboardingDistractionsView.swift */,
+				AA100024 /* OnboardingGoalView.swift */,
+				AA100025 /* OnboardingHowItWorksView.swift */,
+				AA100026 /* OnboardingNextStepView.swift */,
+				AA100027 /* OnboardingWorkRelationView.swift */,
+				AA100028 /* OnboardingScheduleSetupView.swift */,
+				AA100040 /* OnboardingSummaryView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		AA400006 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				AA100030 /* HomeView.swift */,
+				AA100034 /* MainTabView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		AA400007 /* Forest */ = {
+			isa = PBXGroup;
+			children = (
+				AA100031 /* ForestSceneView.swift */,
+				AA100032 /* ForestProgressView.swift */,
+				AA100038 /* AchievementsView.swift */,
+				AA100039 /* ForestIntroOverlay.swift */,
+			);
+			path = Forest;
+			sourceTree = "<group>";
+		};
+		AA400008 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				AA100035 /* AnimatedBackgroundView.swift */,
+				AA100036 /* SelectableCard.swift */,
+				AA100037 /* PrimaryButton.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		AA400009 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AA100004 /* KeyboardSound.mp3 */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AA400010 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA200001 /* Yakor.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA400011 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				AA100033 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA500001 /* Yakor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA700002;
+			buildPhases = (
+				AA600001 /* Sources */,
+				AA300001 /* Frameworks */,
+				AA600002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Yakor;
+			productName = Yakor;
+			productReference = AA200001;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA800001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					AA500001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = AA700001;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				Base,
+			);
+			mainGroup = AA400001;
+			productRefGroup = AA400010;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA500001 /* Yakor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA600002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000003 /* Assets.xcassets in Resources */,
+				AA000004 /* KeyboardSound.mp3 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA600001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000001 /* YakorApp.swift in Sources */,
+				AA000002 /* ContentView.swift in Sources */,
+				AA000010 /* AppState.swift in Sources */,
+				AA000011 /* OnboardingState.swift in Sources */,
+				AA000012 /* UserProgress.swift in Sources */,
+				AA000013 /* Achievement.swift in Sources */,
+				AA000020 /* LaunchScreenView.swift in Sources */,
+				AA000021 /* WelcomeView.swift in Sources */,
+				AA000022 /* OnboardingIntroView.swift in Sources */,
+				AA000023 /* OnboardingDistractionsView.swift in Sources */,
+				AA000024 /* OnboardingGoalView.swift in Sources */,
+				AA000025 /* OnboardingHowItWorksView.swift in Sources */,
+				AA000026 /* OnboardingNextStepView.swift in Sources */,
+				AA000027 /* OnboardingWorkRelationView.swift in Sources */,
+				AA000028 /* OnboardingScheduleSetupView.swift in Sources */,
+				AA000030 /* HomeView.swift in Sources */,
+				AA000031 /* ForestSceneView.swift in Sources */,
+				AA000032 /* ForestProgressView.swift in Sources */,
+				AA000033 /* SettingsView.swift in Sources */,
+				AA000034 /* MainTabView.swift in Sources */,
+				AA000035 /* AnimatedBackgroundView.swift in Sources */,
+				AA000036 /* SelectableCard.swift in Sources */,
+				AA000037 /* PrimaryButton.swift in Sources */,
+				AA000038 /* AchievementsView.swift in Sources */,
+				AA000039 /* ForestIntroOverlay.swift in Sources */,
+				AA000040 /* OnboardingSummaryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA900001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA900002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA900003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Yakor/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Якорь";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yakor.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AA900004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Yakor/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Якорь";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yakor.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA700001 /* Build configuration list for PBXProject "Yakor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA900001 /* Debug */,
+				AA900002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA700002 /* Build configuration list for PBXNativeTarget "Yakor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA900003 /* Debug */,
+				AA900004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA800001 /* Project object */;
+}
